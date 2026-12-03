@@ -17,10 +17,10 @@ from aiogram.types import (
 logging.basicConfig(level=logging.INFO)
 
 # Возьмёт токен из Railway/окружения или подставит запасной
-BOT_TOKEN = os.getenv("BOT_TOKEN") or "9226333457:AAHDKANaGN3sMa_WAhtjYvenaqi2DLAhsws"
+BOT_TOKEN = os.getenv("BOT_TOKEN") or "9213047092:AAE65HP_4Tog2HXRojRwaLT9kFNOFZyGqNU"
 
 # Укажи свой канал: например, "@my_channel" или "-1001234567890"
-CHANNEL_ID = "-1003002367650"
+CHANNEL_ID = ""
 
 bot = Bot(token=BOT_TOKEN)
 dp = Dispatcher()
